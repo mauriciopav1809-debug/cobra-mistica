@@ -48,7 +48,7 @@ body{position:fixed;inset:0}
      Rank.best                        recorde deste aparelho neste jogo
      Rank.setBest(p)                  grava recorde local
 */
-const RANK_URL=''; // produção: colar aqui a URL /exec do Apps Script "Ranking Jogos"
+const RANK_URL='https://script.google.com/macros/s/AKfycbwt3vHhHNXw-QENhINZwur2GnmpcLSSYLxUJ2U4cj8dDar7cq7BlskBKsBCce4ktAyt8g/exec'; // produção: colar aqui a URL /exec do Apps Script "Ranking Jogos"
 const Rank=(()=>{
   const R={rows:null,state:'local',name:'',best:0,uid:'',jogo:'',tok:'',web:false};
   let pre='',tokGame=0,lastRefresh=0;
